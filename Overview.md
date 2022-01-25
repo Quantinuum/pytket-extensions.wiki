@@ -1,0 +1,1 @@
+This repo provides a collection of extensions to [pytket](https://github.com/CQCL/tket), enabling TKET circuits to be run on various backend devices and simulators.
