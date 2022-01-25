@@ -1,0 +1,1 @@
+This page will contain guidelines for contributing to the code for existing extensions.
